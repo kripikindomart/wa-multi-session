@@ -1,0 +1,53 @@
+{
+  "name": "baileys-gateway",
+  "version": "2.0.0",
+  "description": "Advanced WhatsApp Gateway with Multi-Session Support, Group Caching, Poll Decryption, and User Queries",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "echo 'No build needed for JavaScript'",
+    "start": "node src/index.js",
+    "test": "node examples/test.js",
+    "example": "node examples/comprehensive-example.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "baileys",
+    "gateway",
+    "multi-session",
+    "api",
+    "group-management",
+    "poll-decryption",
+    "user-queries",
+    "chat-history",
+    "privacy-settings",
+    "presence-updates"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "qrcode-terminal": "^0.12.0",
+    "pino": "^9.5.0"
+  },
+  "devDependencies": {
+    "dotenv": "^16.0.0"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./Gateway": "./src/Gateway.js",
+    "./Session": "./src/Session.js",
+    "./Messenger": "./src/Messenger.js",
+    "./Utils": "./src/Utils.js",
+    "./UserQueries": "./src/UserQueries.js",
+    "./GroupMetadataCache": "./src/GroupMetadataCache.js",
+    "./MessageStore": "./src/MessageStore.js",
+    "./Constants": "./src/Constants.js"
+  },
+  "files": [
+    "src/**/*",
+    "examples/**/*",
+    "README.md"
+  ]
+}
